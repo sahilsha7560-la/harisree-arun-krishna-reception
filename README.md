@@ -6,4 +6,4 @@ Sunday, 31 January 2027 · 5:30 PM - 8:30 PM · Hotel Merlin International, Opp.
 - Countdown target: script.js -> 2027-01-31T17:30:00+05:30 (IST)
 - Photos: arun-krishna.jpg, harisree.jpg, gallery-1.jpg, gallery-2.jpg
 - Music: song.mp3
-- og.jpg is the link-preview image; set og:url / og:image / twitter:image in index.html to this site's own deployed URL
+- og.jpg is the link-preview image; link-preview URLs point to https://arun-krishna-harisree-reception.vercel.app/
