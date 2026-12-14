@@ -831,6 +831,35 @@ body {
   }
 }
 
+/* ─── CHILDHOOD PHOTOS ─── */
+.childhood-section {
+  background: var(--cream-mid);
+}
+
+/* side by side on every screen size */
+.childhood-section .childhood-grid {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 640px;
+  gap: clamp(12px, 3vw, 24px);
+}
+
+.childhood-card .gallery-item {
+  border: 6px solid var(--white);
+}
+
+.childhood-card .gallery-item img {
+  aspect-ratio: 3 / 4;
+}
+
+.childhood-card figcaption {
+  margin-top: 12px;
+  text-align: center;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--blue-deep);
+}
+
 /* ═══════════════════════════════════
    EVENT DETAILS
 ═══════════════════════════════════ */
